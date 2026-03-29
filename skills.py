@@ -1,0 +1,22 @@
+SKILLS_DB = [
+    "python",
+    "sql",
+    "excel",
+    "pandas",
+    "numpy",
+    "machine learning",
+    "data visualization",
+    "statistics",
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "next.js",
+    "tailwind css",
+    "node.js",
+    "power bi",
+    "tableau",
+    "deep learning",
+    "nlp",
+    "scikit-learn"
+]

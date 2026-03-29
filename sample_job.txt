@@ -1,0 +1,10 @@
+We are hiring a Junior Data Analyst.
+
+Required skills:
+Python, SQL, Pandas, NumPy, Data Visualization, Machine Learning, Excel, Statistics
+
+Responsibilities:
+- Analyze business datasets
+- Clean and preprocess data
+- Build basic machine learning models
+- Communicate insights using charts and reports

@@ -1,0 +1,13 @@
+Aayush Singh
+Aspiring Data Analyst and Python Developer
+
+Skills:
+Python, SQL, Excel, Pandas, NumPy, Machine Learning, Data Visualization, HTML, CSS, JavaScript
+
+Projects:
+- Built a student performance prediction model using machine learning
+- Created a personal portfolio website using Next.js and Tailwind CSS
+- Worked on data cleaning and analysis using Python and Pandas
+
+Education:
+BCA student with strong interest in AI, machine learning, and full-stack development
