@@ -3,13 +3,13 @@ from sklearn.metrics.pairwise import cosine_similarity
 from skills import SKILLS_DB
 
 
-# ------------------ FILE READ ------------------
+
 def read_file(filepath):
     with open(filepath, "r", encoding="utf-8") as file:
         return file.read().lower()
 
 
-# ------------------ SKILL EXTRACTION ------------------
+
 def extract_skills(text, skills_db):
     found_skills = []
     for skill in skills_db:
@@ -18,7 +18,6 @@ def extract_skills(text, skills_db):
     return sorted(found_skills)
 
 
-# ------------------ TEXT SIMILARITY ------------------
 def calculate_match_score(resume_text, job_text):
     vectorizer = TfidfVectorizer()
     vectors = vectorizer.fit_transform([resume_text, job_text])
@@ -26,7 +25,7 @@ def calculate_match_score(resume_text, job_text):
     return round(similarity * 100, 2)
 
 
-# ------------------ SKILL SCORE ------------------
+
 def calculate_skill_score(matched_skills, job_skills):
     if len(job_skills) == 0:
         return 0
@@ -34,7 +33,7 @@ def calculate_skill_score(matched_skills, job_skills):
     return round(score, 2)
 
 
-# ------------------ MAIN PROGRAM ------------------
+
 def main():
     print("=" * 50)
     print("AI Resume Analyzer + Job Match System")
@@ -59,7 +58,7 @@ def main():
     # Final score
     final_score = round((0.7 * skill_score) + (0.3 * text_score), 2)
 
-    # ------------------ OUTPUT ------------------
+  
     print("\nResume Skills Found:")
     print(resume_skills)
 
@@ -85,6 +84,6 @@ def main():
         print("\n❌ Low match. Candidate needs more relevant skills.")
 
 
-# ------------------ RUN ------------------
+
 if __name__ == "__main__":
     main()
